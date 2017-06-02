@@ -15,3 +15,6 @@ My name is **Katja**. I have a background in fine arts and language studies and 
 
 My name is **Roberto**. I studied engineering in Chile, then I did a PhD in Cognitive Science in Paris and now I am leading a group interested in theoretical and applied neuroanatomy at the Institut Pasteur. I study the development and evolution of the brain using mathematical modelling, magnetic resonance imaging and genetics. I have developed computational models to describe the organisation of human sulci, and to simulate cortical folding. My aim is to apply this theoretical framework to the analysis of the human neuranatomical data. I have also developed several Web tools for online collaboration in  to help develop an open neuroscience.
 
+**
+
+Hello, my name is **Sébastien**. I studied signal and image processing, and now researching and developping machine/deep learning approaches. 
