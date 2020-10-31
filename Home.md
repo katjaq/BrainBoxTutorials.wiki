@@ -18,3 +18,7 @@ My name is **Roberto**. I studied engineering in Chile, then I did a PhD in Cogn
 **
 
 Hello, my name is **Sébastien**. I studied signal and image processing, and now researching and developping machine/deep learning approaches. 
+
+**
+
+Hello, my name is **Shreya**. I'm an undergraduate who is currently doing a Joint Honours in Psychology and Biology at Newcastle University in the UK and enthused with everything and anything to do with Neuroscience! 
